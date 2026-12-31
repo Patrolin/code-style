@@ -13,6 +13,7 @@ partition := MBR_partition{}
 
 getMBR :: proc() -> MBR {}
 getPartition :: proc() -> MBR_partition {}
+shell_escapeForDoubleQuoteString :: proc() {}
 ```
 ## My old style - forced type/var case, any field/proc case, forced proc underscores
 ```odin
@@ -26,6 +27,7 @@ partition := MBR_partition{}
 
 get_mbr :: proc() -> MBR {}
 get_partition :: proc() -> MBR_partition {}
+shell_escape_for_double_quote_string :: proc() {}
 ```
 ## Casey's style - forced type/proc case, any field/var case, any underscores
 ```odin
@@ -39,6 +41,7 @@ partition := mbr_partition{}
 
 GetMBR :: proc() -> mbr {}
 GetPartition :: proc() -> mbr_partition {}
+ShellEscapeForDoubleQuoteString :: proc() {}
 ```
 ## Compromise style - forced type case, any field/var/proc case, any underscores
 ```odin
@@ -52,6 +55,7 @@ partition := mbr_partition{}
 
 getMBR :: proc() -> mbr {}
 getPartition :: proc() -> mbr_partition {}
+shell_escapeForDoubleQuoteString :: proc() {}
 ```
 ## Cop out style - any case, any underscores
 ```odin
@@ -65,4 +69,5 @@ partition := MBR_partition_t{}
 
 getMBR :: proc() -> MBR_t {}
 getPartition :: proc() -> MBR_partition_t {}
+shell_escapeForDoubleQuoteString :: proc() {}
 ```
