@@ -8,7 +8,7 @@ MBR :: struct {
 }
 MBR_partition :: struct {}
 
-MBR := MBR{} // invalid in most languages
+MBR := MBR{} // invalid in most languages, ungreppable
 partition := MBR_partition{}
 
 getMBR :: proc() -> MBR {}
