@@ -45,16 +45,16 @@ ShellEscapeForDoubleQuoteString :: proc() {}
 ```
 ## Compromise style - forced type case, any field/var/proc case, any underscores
 ```odin
-mbr :: struct {
-  partitions: [4]mbr_partition
+disk_MBR :: struct {
+  partitions: [4]disk_MBR_partition
 }
-mbr_partition :: struct {}
+disk_MBR_partition :: struct {}
 
-MBR := mbr{}
-partition := mbr_partition{}
+MBR := disk_MBR{}
+partition := disk_MBR_partition{}
 
-getMBR :: proc() -> mbr {}
-getPartition :: proc() -> mbr_partition {}
+getMBR :: proc() -> disk_MBR {}
+getPartition :: proc() -> disk_MBR_partition {}
 shell_escapeForDoubleQuoteString :: proc() {}
 ```
 ## Cop out style - any case, any underscores
